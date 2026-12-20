@@ -57,7 +57,7 @@ importers:
         specifier: ^2.3.3
         version: 2.3.3
       next:
-        specifier: ^16.5.2
+        specifier: ^16.5.3
         version: 16.5.3(@types/node@25.9.13)(babel-plugin-react-compiler@1.0.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       prettier:
         specifier: ^3.10.3
@@ -655,7 +655,7 @@ packages:
     resolution: {integrity: sha512-9vJdwWhmlmA/bqykS4fdREI7aDvCjoYucXAB8ARsIZWFLx/1NeNXhTPgQab6ZuDp99exJXBlY1mY/oJf7rXYqg==}
 
   '@piro0919/eslint-config@https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4':
-    resolution: {gitHosted: true, tarball: https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4}
+    resolution: {gitHosted: true, integrity: sha512-TgB6I0MWj6pjyKWEMupks28j3dg6bsaMY03da/hUClPJQeitoUIC1IbPsNh6dwQNA2/vmKFuB3GJddMFRNn/ew==, tarball: https://codeload.github.com/piro0919/eslint-config/tar.gz/d2927b7c3cd5a7a1eaa23dd5611ef7e1fe0a7be4}
     version: 1.1.0
     peerDependencies:
       eslint: ^9.0.0 || ^10.0.0
